@@ -1,132 +1,38 @@
-# 🧑‍💼 Customer Segmentation
+# E-commerce Customer Segmentation
 
-A comprehensive project for customer segmentation using unsupervised machine learning techniques. This repository demonstrates the process of clustering customers based on their Recency, Frequency, and Monetary (RFM) features and visualizes key insights to drive business decisions.
+Interactive dashboard segmenting customers with RFM analysis and K-Means clustering for marketing and retention decisions.
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
-## 🚀 Overview
+### Overview
+Not all customers behave the same. This project groups customers into meaningful segments so marketing and retention efforts can be targeted instead of generic.
 
-Customer segmentation enables businesses to group their customers by purchasing behaviors, helping tailor marketing strategies and improve customer retention. This project uses clustering algorithms (K-Means) to identify distinct groups within customer data and visualizes their characteristics.
+### Tech Stack
+| Area | Tools Used |
+|---|---|
+| Language | Python |
+| Analysis | Pandas, RFM Analysis |
+| Machine Learning | Scikit-learn, K-Means Clustering |
+| Dashboard | Streamlit |
+| Notebook | Jupyter Notebook |
 
----
+### Features
+| Feature | Description |
+|---|---|
+| Cluster Distribution | Customer count per segment |
+| Revenue Contribution | Revenue share by segment |
+| Visualisations | Segment behaviour charts |
+| Downloadable Reports | Export segmentation results |
 
-## 📁 Folder Structure
-```text
-ecommerce-customer-segmentation/
-│
-├── assets/
-│   ├── screenshots/
-│   │   ├── dashboard.png
-│   │   ├── cluster_evaluation.png
-│   │   ├── cluster_insights.png
-│   │   ├── cluster_feature_averages.png
-│   │
-│   ├── data/
-│   │     ├── processed/
-│   │     │      └── rfm_clusters.csv
-│   │     ├── raw
-│   │          └── data.csv
-│   └── images/
-│       ├── logo.png
-│       ├── wb1.png
-│       └── workflow.png
-├── app.py
-│
-├── notebooks/
-│   └── customer_segmentation.ipynb
-├── requirements.txt
-└── README.md
-```
-
-## 🖼️ Screenshots
-
-### Clustering Evaluation
-
-Shows how the optimal number of clusters is determined using the Elbow and Silhouette methods.
-
-![Clustering Evaluation](assets/screenshots/clustering_evaluation.png)
-
----
-
-### Cluster Insights
-
-Visualizes customer distribution across clusters and their revenue contribution.
-
-![Cluster Insights](assets/screenshots/cluster_insights.png)
-
----
-
-### Cluster Feature Averages
-
-Highlights average RFM values for each cluster, revealing behavioral differences.
-
-![Cluster Feature Averages](assets/screenshots/rfm_visualizations.png)
-
----
-
-### Customer Dataset
-
-Displays a sample of the segmented customer dataset, including assigned clusters and business labels.
-
-![Customer Dataset with Clusters](assets/screenshots/dataset.png)
-
----
-
-### Cluster Heatmap
-Displays a heatmap visualizing the feature distribution across clusters, helping identify patterns and similarities in customer behavior.
-
-![Cluster Heatmap](assets/screenshots/cluster_heatmap.png)
-
----
-
-## 📦 Requirements
-
-- Python 3.9+
-- pandas, numpy, scikit-learn, matplotlib, seaborn, plotly, streamlit
-
-Install dependencies:
-
+### How to Run
 ```bash
 pip install -r requirements.txt
+streamlit run app.py
 ```
 
----
-
-## 📝 Usage
-
-Clone the repo and run the main notebook or app:
-
-```bash
-git clone https://github.com/yourusername/customer-segmentation-ecommerce.git
-cd customer-segmentation-ecommerce
-jupyter notebook notebooks/customer_segmentation.ipynb
-# or run the dashboard
-streamlit run app/app.py
-```
-
----
-
-## 💡 Applications
-
-- Targeted marketing campaigns
-- Loyalty program design
-- Churn prediction
-- Product recommendations
-
----
-
-## 🤝 Contributing
-
-Contributions and suggestions are welcome! Please open an issue or submit a pull request.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-## ✨ Acknowledgements
-
-Special thanks to the open-source data science community for inspiration and helpful resources.
+### Author
+Akbar Naeem - [LinkedIn](https://www.linkedin.com/in/akbar-naeem) | [LeetCode](https://leetcode.com/u/akbarnaeem/)
